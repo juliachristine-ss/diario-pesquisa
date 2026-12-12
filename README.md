@@ -13,3 +13,5 @@ Repositorio para registrar as anotacoes e as conclusoes de uma pesquisa. Usado n
 - conclusoes.txt: conclusoes parciais
 - hipoteses.txt: hipoteses levantadas
 - .gitignore: arquivos que o Git deve ignorar
+ ## Contribuicao
+Sugestoes sao bem-vindas por meio de Pull Request.
